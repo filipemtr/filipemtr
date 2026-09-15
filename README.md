@@ -42,11 +42,10 @@
 
 <p align="center">
 Apache Spark para processamento distribuído <br>
-PostgreSQL, Oracle, Redis, MongoDB <br>
-Modelagem Dimensional <br>
-Orquestração com Airflow <br>
+Oracle, Redis, MongoDB <br>
 AWS <br>
-Tableau <br>
+Big Data <br>
+Dev. Web <br>
 </p>
 
 
