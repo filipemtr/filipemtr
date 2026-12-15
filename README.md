@@ -47,10 +47,10 @@
 <h2 align="center">Estudos atuais</h2>
 
 <p align="center">
-  React, TypeScript, Next.JS.
-  Pentest no Kali Linux.
-  Fundamentos de Segurança.
-  Blue Team, Red Team e Purple Team e seus fundamentos.
+  <b>React, TypeScript, Next.JS.</b> <br>
+  <b>Pentest</b> no <b>Kali Linux.</b> <br>
+  Fundamentos de <b>Segurança.</b> <br>
+  <b>Blue Team, Red Team, Purple Team</b> e seus fundamentos. <br>
   
 </p>
 
