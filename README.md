@@ -2,7 +2,7 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=25&duration=2500&pause=1000&color=F7F7F7&width=435&lines=Filipe+Monteiro%3A+Hello+World!)](https://git.io/typing-svg" />
 </p>
 
-<table width="400">
+<table width="400" align="center">
   <tr>
     <td width="100%" align="center" valign="middle">
       <img src="https://media.tenor.com/bhewUhwCTYYAAAAj/tux-linux-tux.gif" width="240" alt="Tux usando um notebook" />
