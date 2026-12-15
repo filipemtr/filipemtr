@@ -11,11 +11,11 @@
 </p>
 
 <p align="center">
-  <b>Data Engineering | Python | Databricks | AWS</b>
+  <b>Data Engineering | Cybersecurity Fundamentals | Web Development </b>
 </p>
 
 <p align="center">
-  <i>"Eu vou pedir para os anjos cantarem por mim."</i>
+  <i>"Errare humanum est, perseverare autem diabolicum."</i>
 </p>
 
 <p align="center">
@@ -33,13 +33,13 @@
   <img src="https://cdn.simpleicons.org/apachespark/FFFFFF" height="40">
 </p>
 
-<br>
-
 <p align="center">
     <img src="https://cdn.simpleicons.org/linux/111/eee" width="45">
     <img src="https://cdn.simpleicons.org/react/111/eee" width="45">
     <img src="https://cdn.simpleicons.org/typescript/111/eee" width="45">
     <img src="https://cdn.simpleicons.org/gnubash/111/eee" width="45">
+    <img src="https://cdn.simpleicons.org/nextdotjs/111/eee" width="45">
+    
     
 </p>
 
@@ -47,11 +47,11 @@
 <h2 align="center">Estudos atuais</h2>
 
 <p align="center">
-Apache Spark para processamento distribuído <br>
-Oracle, Redis, MongoDB <br>
-AWS <br>
-Big Data <br>
-Dev. Web <br>
+  React, TypeScript, Next.JS.
+  Pentest no Kali Linux.
+  Fundamentos de Segurança.
+  Blue Team, Red Team e Purple Team e seus fundamentos.
+  
 </p>
 
 
@@ -63,7 +63,7 @@ Dev. Web <br>
     <img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white">
   </a>
   &nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/filipe-m-ab49743b3/">
+  <a href="https://www.linkedin.com/in/filipemonteiro11/">
     <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white">
   </a>
 </p>
