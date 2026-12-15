@@ -24,17 +24,23 @@
 
 <p align="center">
   <img src="https://cdn.simpleicons.org/python/white" width="45">
-  <img src="https://cdn.simpleicons.org/numpy/white" width="45">
-  <img src="https://cdn.simpleicons.org/pandas/white" width="45">
   <img src="https://cdn.simpleicons.org/apacheairflow/white" width="45">
   <img src="https://cdn.simpleicons.org/docker/white" width="45">
   <img src="https://cdn.simpleicons.org/mysql/white" width="45">
   <img src="https://cdn.simpleicons.org/postgresql/white" width="45">
-  <img src="https://cdn.simpleicons.org/ubuntu/white" width="45">
   <img width="50" height="50" alt="result_imagem_2024-12-20_111655461-removebg-preview" src="https://github.com/user-attachments/assets/df11e858-c7e4-41b6-8f8b-d08845ed76a7" />
   <img src="https://cdn.simpleicons.org/databricks/FFFFFF" height="40">
   <img src="https://cdn.simpleicons.org/apachespark/FFFFFF" height="40">
-  <img src="https://cdn.simpleicons.org/mongodb/FFFFFF" height="40">
+</p>
+
+<br>
+
+<p align="center">
+    <img src="https://cdn.simpleicons.org/linux/111/eee" width="45">
+    <img src="https://cdn.simpleicons.org/react/111/eee" width="45">
+    <img src="https://cdn.simpleicons.org/typescript/111/eee" width="45">
+    <img src="https://cdn.simpleicons.org/gnubash/111/eee" width="45">
+    
 </p>
 
 
